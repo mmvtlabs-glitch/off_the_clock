@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Off_the_Clock</title>
+  <meta name="description" content="How the Off the Clock overtime tracker app by MMVT Labs handles your information.">
+  <meta name="author" content="MMVT Labs">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07070d">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2300f0ff' stroke-width='5'/%3E%3Cpath d='M32 19v14l9 6' fill='none' stroke='%23ff2bd6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+:root {
+  --bg: #07070d;
+  --bg-2: #0e0e1a;
+  --panel: #12121f;
+  --line: #26263d;
+  --text: #e6e6f0;
+  --muted: #9a9ab5;
+  --cyan: #00f0ff;
+  --pink: #ff2bd6;
+  --yellow: #f5ff3b;
+  --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --max: 46rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(60rem 30rem at 110% -10%, rgba(255, 43, 214, .12), transparent 60%),
+    radial-gradient(50rem 30rem at -10% 10%, rgba(0, 240, 255, .10), transparent 60%),
+    linear-gradient(var(--bg), var(--bg-2));
+  background-attachment: fixed;
+  color: var(--text);
+  font: 1rem/1.7 var(--sans);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(255,255,255,.025) 0 1px, transparent 1px 3px);
+  z-index: 100;
+}
+a { color: var(--cyan); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--pink); }
+:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; border-radius: 2px; }
+.skip {
+  position: absolute; left: 1rem; top: -3rem;
+  background: var(--yellow); color: #000; padding: .5rem .75rem; font-weight: 700; z-index: 200;
+}
+.skip:focus { top: 1rem; }
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .85rem clamp(1rem, 4vw, 2rem);
+  background: rgba(7, 7, 13, .82);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 1px 0 rgba(0, 240, 255, .25);
+}
+.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--text); font: 700 1.05rem var(--mono); letter-spacing: .02em; }
+.brand-mark { color: var(--pink); text-shadow: 0 0 10px var(--pink); }
+.site-header nav { display: flex; gap: 1.25rem; font: .9rem var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+.site-header nav a { color: var(--muted); text-decoration: none; padding: .25rem 0; border-bottom: 1px solid transparent; }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--cyan); border-bottom-color: var(--cyan); }
+.wrap { flex: 1; width: 100%; max-width: var(--max); margin: 0 auto; padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1rem, 4vw, 1.5rem) 4rem; }
+.kicker { margin: 0 0 .5rem; font: .8rem var(--mono); color: var(--pink); letter-spacing: .12em; text-transform: uppercase; }
+h1, h2, h3 { font-family: var(--mono); line-height: 1.25; letter-spacing: -.01em; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 0 0 1rem; color: #fff; text-shadow: 0 0 18px rgba(0, 240, 255, .45); }
+h2 {
+  font-size: 1.25rem; margin: 3rem 0 1rem; padding-bottom: .5rem; color: var(--cyan);
+  border-bottom: 1px solid var(--line);
+}
+h2::before { content: "> "; color: var(--pink); }
+h3 { font-size: 1.02rem; margin: 2rem 0 .75rem; color: var(--yellow); }
+p, ul, ol, table { margin: 0 0 1.1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .55rem; }
+li::marker { color: var(--pink); }
+strong { color: #fff; }
+.doc-head { margin-bottom: 2rem; }
+.dates { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; }
+.dates div {
+  border: 1px solid var(--line); background: var(--panel);
+  padding: .45rem .8rem; clip-path: polygon(0 0, 100% 0, 100% 70%, calc(100% - 10px) 100%, 0 100%);
+}
+.dates dt { font: .7rem var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
+.dates dd { margin: 0; font: 600 .95rem var(--mono); color: var(--text); }
+#markdown-toc {
+  list-style: none; padding: 1rem 1.25rem; margin: 0 0 2.5rem;
+  background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--pink);
+  font: .9rem var(--mono); columns: 2 14rem; column-gap: 2rem;
+}
+#markdown-toc::before { content: "// contents"; display: block; column-span: all; color: var(--muted); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .6rem; }
+#markdown-toc li { margin: 0 0 .35rem; break-inside: avoid; }
+#markdown-toc a { color: var(--text); text-decoration: none; }
+#markdown-toc a:hover { color: var(--cyan); }
+table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .7rem .85rem; border: 1px solid var(--line); }
+th { background: var(--panel); font: 600 .8rem var(--mono); color: var(--cyan); text-transform: uppercase; letter-spacing: .08em; white-space: nowrap; }
+td:first-child { font-weight: 600; color: #fff; white-space: nowrap; }
+tbody tr:nth-child(even) { background: rgba(255, 255, 255, .02); }
+.hero { padding: 3rem 0; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 34rem; }
+.btn {
+  display: inline-block; margin-top: .5rem; padding: .75rem 1.25rem;
+  font: 600 .9rem var(--mono); text-transform: uppercase; letter-spacing: .08em; text-decoration: none;
+  color: #000; background: var(--cyan);
+  clip-path: polygon(0 0, 100% 0, 100% 65%, calc(100% - 12px) 100%, 0 100%);
+  transition: background .15s;
+}
+.btn:hover { background: var(--pink); color: #000; }
+.site-footer { border-top: 1px solid var(--line); padding: 1.5rem clamp(1rem, 4vw, 2rem); text-align: center; font: .85rem var(--mono); color: var(--muted); }
+.site-footer p { margin: .25rem 0; }
+.muted { color: var(--muted); opacity: .75; }
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after {
+  content: attr(data-text); position: absolute; inset: 0; pointer-events: none; opacity: 0;
+}
+.glitch::before { color: var(--pink); animation: glitch-a 6s infinite steps(1); }
+.glitch::after { color: var(--cyan); animation: glitch-b 6s infinite steps(1); }
+@keyframes glitch-a {
+  0%, 92%, 100% { opacity: 0; transform: none; clip-path: none; }
+  93% { opacity: .8; transform: translate(-3px, 1px); clip-path: inset(10% 0 55% 0); }
+  95% { opacity: .8; transform: translate(2px, -1px); clip-path: inset(60% 0 10% 0); }
+  97% { opacity: 0; }
+}
+@keyframes glitch-b {
+  0%, 92%, 100% { opacity: 0; transform: none; clip-path: none; }
+  94% { opacity: .8; transform: translate(3px, -1px); clip-path: inset(40% 0 30% 0); }
+  96% { opacity: .8; transform: translate(-2px, 1px); clip-path: inset(5% 0 75% 0); }
+  98% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .glitch::before, .glitch::after { animation: none; }
+}
+@media (max-width: 30rem) {
+  .site-header nav { gap: .9rem; font-size: .8rem; }
+  td:first-child { white-space: normal; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  body::after, .site-header, .skip, .site-footer .muted, #markdown-toc { display: none; }
+  h1, h2, h3, strong, td:first-child, .dates dd { color: #000; text-shadow: none; }
+  h2::before, .glitch::before, .glitch::after { content: none; }
+  a { color: #000; }
+  th { background: #eee; color: #000; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Off_the_Clock">
+      <span class="brand-mark" aria-hidden="true">&#9201;</span>
+      <span class="glitch" data-text="Off_the_Clock">Off_the_Clock</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#markdown-toc" aria-current="page">Privacy</a>
+      <a href="mailto:mmvtlabs@gmail.com">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <article class="policy" id="top">
+      <header class="doc-head">
+        <p class="kicker">// legal &middot; Off_the_Clock</p>
+        <h1 class="glitch" data-text="Privacy Policy">Privacy Policy</h1>
+        <dl class="dates">
+                    <div><dt>Effective</dt><dd>December 13, 2026</dd></div>
+          <div><dt>Last updated</dt><dd>December 13, 2026</dd></div>
+        </dl>
+      </header>
+<nav aria-label="Contents">
+<ul id="markdown-toc">
+<li><a href="#1-introduction">1. Introduction</a></li>
+<li><a href="#2-about-the-application">2. About the Application</a></li>
+<li><a href="#3-information-we-collect">3. Information We Collect</a></li>
+<li><a href="#4-how-we-use-your-information">4. How We Use Your Information</a></li>
+<li><a href="#5-data-retention-and-deletion">5. Data Retention and Deletion</a></li>
+<li><a href="#6-what-we-do-not-do">6. What We Do Not Do</a></li>
+<li><a href="#7-third-party-services">7. Third-Party Services</a></li>
+<li><a href="#8-user-responsibilities">8. User Responsibilities</a></li>
+<li><a href="#9-limitation-of-liability">9. Limitation of Liability</a></li>
+<li><a href="#10-childrens-privacy">10. Children's Privacy</a></li>
+<li><a href="#11-our-privacy-and-security-practices">11. Our Privacy and Security Practices</a></li>
+<li><a href="#12-changes-to-this-policy">12. Changes to This Policy</a></li>
+<li><a href="#13-contact-us">13. Contact Us</a></li>
+</ul>
+</nav>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>This Privacy Policy explains what information the <strong>Off the Clock: Overtime Hours Tracker</strong> mobile application collects, why it is collected, how it is used, and what it is not used for. By installing or using the Application, you agree to the terms of this Privacy Policy.</p>
+<h3 id="definitions">Definitions</h3>
+<ul>
+<li><strong>"Developer", "we", "us" or "our"</strong> means MMVT Labs, the developer and publisher of the Application.</li>
+<li><strong>"Application" or "App"</strong> means the <strong>Off the Clock: Overtime Hours Tracker</strong>, <strong>OTC</strong>, or <strong>Off the Clock</strong> mobile application, including its optional built-in web server and web dashboard.</li>
+<li><strong>"User", "you" or "your"</strong> means any individual who installs, accesses or uses the Application on a device they own or are authorized to use.</li>
+<li><strong>"Device"</strong> means the mobile phone or tablet on which the Application is installed.</li>
+<li><strong>"Personal Information"</strong> means any information that identifies, or can reasonably be used to identify, an individual.</li>
+</ul>
+<h2 id="2-about-the-application">2. About the Application</h2>
+<p><strong>Off the Clock</strong> is installed on a User's personal or authorized Device to help the User track, record, review and share the overtime hours they work beyond a specified end date or time of their normal working hours.</p>
+<p>All overtime records, settings and related data are stored locally on the User's Device. We do not send or receive any copy or information of your overtime records or company details.</p>
+<h2 id="3-information-we-collect">3. Information We Collect</h2>
+<h3 id="31-information-stored-only-on-your-device">3.1 Information stored only on your Device</h3>
+<ul>
+<li><strong>Profile details.</strong> The name and company or organization you enter during setup, along with your work schedule, overtime entries, times, duration and notes. These are used to build your records and reports. At no time are any of these copied or shared with us or any third party provider.</li>
+<li><strong>Location (optional).</strong> If you enable this feature, the App records your location at the moment you start an overtime session and at the moment you stop or save it. This lets you refer back to where previous overtime took place, including any assumed travel time. The App does not track your location continuously or in the background, and this location data does not leave the App.</li>
+</ul>
+<h3 id="32-information-you-choose-to-send-us-feature-requests">3.2 Information you choose to send us (feature requests)</h3>
+<p>If you use the optional <strong>Request a feature</strong> option, the App may collect:</p>
+<ul>
+<li><strong>Your name</strong></li>
+<li><strong>Your email address</strong></li>
+<li><strong>A voice note (optional)</strong></li>
+</ul>
+<p>The request is filled in within the App, which then opens your Device's default email app. You choose which email account sends the message, and nothing is sent until you send it. The optional voice note is offered for Users who find it easier to describe an idea by speaking. The voice recording is then attached to the email so we can listen to it.</p>
+<h2 id="4-how-we-use-your-information">4. How We Use Your Information</h2>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th>How it is used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Location</td>
+<td>Used only inside the App on your Device, to show where your overtime started and ended. The Developer has no access to your location at any time.</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Used internally only, to reference your feature request.</td>
+</tr>
+<tr>
+<td>Email address</td>
+<td>Used internally only, to identify you as the sender of a feature request.</td>
+</tr>
+<tr>
+<td>Voice note</td>
+<td>Listened to internally to understand your feature request. If the voice note is not in English, we may use third-party tools such as Google Translate to translate it, so we can decide whether the request fits the goals of the App.</td>
+</tr>
+</tbody>
+</table>
+<p>We may, on rare occasions, contact you to clarify part of a feature request. In most cases, we will not contact you to confirm or deny that your request was received, reviewed or considered.</p>
+<p>The Developer decides, at its sole discretion, which features (in whole or in part) are implemented in the App, and when.</p>
+<h2 id="5-data-retention-and-deletion">5. Data Retention and Deletion</h2>
+<ul>
+<li><strong>Voice notes</strong> are typically deleted within 30 days of the feature request email being received.</li>
+<li><strong>Unopened emails:</strong> if a feature request email has not been opened within 40 days of being received (our 30-day retention period plus a 10-day grace period), the email and any attachments are deleted from our inbox.</li>
+<li><strong>Data on your Device</strong> (overtime records, profile details and location entries) remains under your control. It is removed when you delete it within the App, clear the App's data, or uninstall the App.</li>
+</ul>
+<h2 id="6-what-we-do-not-do">6. What We Do Not Do</h2>
+<ul>
+<li>We do not share your name or email address with third-party vendors.</li>
+<li>We do not show ads in the App, and we do not use your information for advertising.</li>
+<li>We do not sell your voice recordings.</li>
+<li>We do not sell your personal information, and we never will.</li>
+<li>We do not collect analytics within the App. The only usage statistics available to us are those provided by Google Play through its own developer console.</li>
+</ul>
+<p>The only exception to third-party processing is the optional translation of non-English voice notes described in Section 4.</p>
+<h2 id="7-third-party-services">7. Third-Party Services</h2>
+<p>Some parts of the App rely on services we do not control. Their own privacy policies apply to the information they handle:</p>
+<ul>
+<li><strong>Google Play</strong> handles App downloads, in-app purchases (such as the Pro unlock) and the usage statistics described in Section 6.</li>
+<li><strong>Your email provider</strong> handles any feature request email you choose to send.</li>
+<li><strong>Google Translate</strong> or similar tools may process a non-English voice note, as described in Section 4.</li>
+</ul>
+<h2 id="8-user-responsibilities">8. User Responsibilities</h2>
+<p>By using the App, you accept responsibility for the following:</p>
+<ul>
+<li><strong>Accurate information.</strong> Entering accurate details into the App, including your name, the company you work for and the times you work, and for how you use the App and its reports.</li>
+<li><strong>Web server use.</strong> Deciding which local networks are trustworthy before enabling the built-in web server, turning the web server off when it is not needed, and setting an inactivity timeout that suits your needs.</li>
+<li><strong>Credentials.</strong> Keeping your web server username and password safe. The App generates strong credentials by default. If you replace them with your own password, or choose not to use the App's built-in password generator, you accept the risk that a weaker password may be easier to guess or crack.</li>
+<li><strong>Certificates.</strong> Obtaining, installing and renewing any certificate you upload from a third-party certificate authority (CA), including any costs or changes that come with that service.</li>
+<li><strong>Unencrypted backups.</strong> Backups are unencrypted by default, so they can be moved to a new Device easily. Anyone with access to an unencrypted backup file can read its contents. You are responsible for securing these files, including where you store them, how you share them and who can access them.</li>
+<li><strong>Master password (Pro).</strong> Pro users can encrypt backups with a master password. The App does not store or record the master password, either on the Device or inside the backup. If you lose or forget it, the encrypted backup cannot be restored on any Device, and the Developer cannot recover it. You alone are responsible for keeping your master password safe.</li>
+<li><strong>Your Device.</strong> Keeping your Device secure, including using the App lock where appropriate.</li>
+</ul>
+<h2 id="9-limitation-of-liability">9. Limitation of Liability</h2>
+<p>To the fullest extent permitted by law, MMVT Labs is not responsible or liable for:</p>
+<ul>
+<li>Use of the web server or web dashboard on networks that are not secure or trusted.</li>
+<li>Unauthorized access resulting from weak, reused or user-defined passwords, or from changes to the App's default credentials.</li>
+<li>Certificates issued by third-party certificate authorities, or any costs or changes related to them.</li>
+<li>Data loss or exposure resulting from a lost, stolen or damaged Device, or from backups stored or shared in an unsecured way, including unencrypted backups.</li>
+<li>Loss of access to encrypted backups because the master password was lost or forgotten.</li>
+<li>Decisions or claims based on inaccurate information entered into the App.</li>
+</ul>
+<h2 id="10-childrens-privacy">10. Children's Privacy</h2>
+<p>The App is intended for working adults and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has sent us information through a feature request, contact us and we will delete it.</p>
+<h2 id="11-our-privacy-and-security-practices">11. Our Privacy and Security Practices</h2>
+<p>MMVT Labs follows the principles of the EU General Data Protection Regulation (GDPR) as best practice, along with recognized security and data-retention practices. User safety is the first consideration in how the data described in this policy is handled.</p>
+<p>The App is designed to keep every feature and service local to your Device, which places control of your data, and responsibility for it, with you. Future updates may add optional remote or cloud services where a feature requires them. This is not a priority and will be avoided where possible. If such services are added, Users will be informed of the change and what it involves through this Privacy Policy and within the App.</p>
+<h2 id="12-changes-to-this-policy">12. Changes to This Policy</h2>
+<p>MMVT Labs may update or adjust this Privacy Policy at any time. Changes will be posted in this Privacy Policy and, where significant, announced within the App. Changes take effect when the updated policy is published, and the "Last updated" date at the top will be revised. Continued use of the App after an update means you accept the revised policy.</p>
+<h2 id="13-contact-us">13. Contact Us</h2>
+<p>If you have questions about this Privacy Policy or want us to delete a feature request you sent, contact:</p>
+<p><strong>MMVT Labs</strong><br />
+Email: <a href="mailto:mmvtlabs@gmail.com">mmvtlabs@gmail.com</a></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 MMVT Labs · <a href="mailto:mmvtlabs@gmail.com">mmvtlabs@gmail.com</a></p>
+    <p class="muted">No trackers. No cookies. No third-party scripts.</p>
+  </footer>
+</body>
+</html>
