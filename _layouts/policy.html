@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="policy">
+  <header class="doc-head">
+    <p class="kicker">// legal &middot; {{ site.title }}</p>
+    <h1 class="glitch" data-text="{{ page.title }}">{{ page.title }}</h1>
+    <dl class="dates">
+      <div><dt>Effective</dt><dd>{{ page.effective_date }}</dd></div>
+      <div><dt>Last updated</dt><dd>{{ page.last_updated }}</dd></div>
+    </dl>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>
